@@ -69,12 +69,12 @@ from .cli import (
     note,
     register_chat_commands,
     register_notebook_commands,
-    # Register functions for top-level commands
     register_session_commands,
     research,
     share,
     skill,
     source,
+    recipe,
 )
 from .cli.grouped import SectionedGroup
 
@@ -144,6 +144,7 @@ cli.add_command(share)
 cli.add_command(skill)
 cli.add_command(research)
 cli.add_command(language)
+cli.add_command(recipe)
 
 
 # =============================================================================

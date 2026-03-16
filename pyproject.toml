@@ -25,6 +25,7 @@ dependencies = [
     "httpx>=0.27.0",
     "click>=8.0.0",
     "rich>=13.0.0",
+    "mcp>=0.1.0",
 ]
 
 [project.urls]
@@ -52,6 +53,7 @@ all = ["notebooklm-py[browser,dev]"]
 
 [project.scripts]
 notebooklm = "notebooklm.notebooklm_cli:main"
+notebooklm-mcp = "notebooklm.mcp:main"
 
 [build-system]
 requires = ["hatchling", "hatch-fancy-pypi-readme"]

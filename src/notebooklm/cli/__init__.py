@@ -77,6 +77,7 @@ from .session import register_session_commands
 from .share import share
 from .skill import skill
 from .source import source
+from .recipe import recipe
 
 __all__ = [
     # Command groups (subcommand style)
@@ -90,6 +91,7 @@ __all__ = [
     "skill",
     "research",
     "language",
+    "recipe",
     # Language config
     "get_language",
     # Register functions (top-level command style)
